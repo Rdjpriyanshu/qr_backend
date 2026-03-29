@@ -1,0 +1,20 @@
+{
+  "name": "qr-attendance-server",
+  "version": "1.0.0",
+  "description": "Backend server for QR Attendance System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.0",
+    "sql.js": "^1.11.0",
+    "uuid": "^10.0.0"
+  }
+}
